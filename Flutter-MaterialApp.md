@@ -1,4 +1,4 @@
-**## # Theme**
+## **Theme Dark and Light**
 
 Material App üzerinde, theme belirlerken Sistem'in temasını otomatik almasını istiyorsak aşağıdaki komut kullanılır.
 
